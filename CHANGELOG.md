@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.109.1](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.109.0...v26.109.1) (2026-09-14)
+
+
+### Bug Fixes
+
+* **detect:** Detect `_TZE28C1000000_6fk3gewc` as WETEN PCI E https://github.com/Koenkk/zigbee2mqtt/issues/32914 ([9cb8954](https://github.com/Koenkk/zigbee-herdsman-converters/commit/9cb895488cd97fc21f89e9610a28b0fa4566e756))
+
 ## [26.109.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.108.1...v26.109.0) (2026-09-14)
 
 
